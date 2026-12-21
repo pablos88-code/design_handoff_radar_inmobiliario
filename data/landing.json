@@ -1,6 +1,6 @@
 {
-  "totalProperties": 95,
-  "newToday": 95,
+  "totalProperties": 96,
+  "newToday": 96,
   "particulars": 2,
   "zonesCount": 11,
   "zones": [
@@ -16,5 +16,5 @@
     "Soutomaior",
     "Vigo"
   ],
-  "generatedAt": "2026-12-21T03:52:31+00:00"
+  "generatedAt": "2026-12-21T14:09:22+00:00"
 }
